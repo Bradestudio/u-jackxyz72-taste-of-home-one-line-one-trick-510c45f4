@@ -21,7 +21,10 @@ three-step trick in cooking order (cold rice, paste fried till
 its oil blushes red, kecap manis last to caramelise on the wok),
 sensory payoff (smoky-sweet, crackling edges, runny egg), and a
 small true joke at the end — spoons really do fight for the
-crispy bits.
+crispy bits. Revised once after a first full draft: an earlier
+version spent characters on "steaming" and "the crispy bits";
+cutting both kept the wok-caramel trick, the texture contrast
+and the spoon joke inside the 200-character gate.
 """
 
 import os
